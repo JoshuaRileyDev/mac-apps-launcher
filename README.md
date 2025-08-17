@@ -1,4 +1,5 @@
 # Mac Apps Launcher MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/JoshuaRileyDev/mac-apps-launcher)](https://archestra.ai/mcp-catalog/joshuarileydev__mac-apps-launcher)
 
 A Model Context Protocol (MCP) server for launching and managing macOS applications.
 
